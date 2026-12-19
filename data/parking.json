@@ -2,16 +2,16 @@
   "status": "ok",
   "source": "수원도시공사 공개 주차현황",
   "sourceUrl": "https://parking.suwonudc.co.kr/",
-  "updatedAt": "2026-12-19T17:49:42+00:00",
+  "updatedAt": "2026-12-19T20:36:25+00:00",
   "spaces": [
     {
       "id": "hwahong",
-      "free": 374,
+      "free": 388,
       "capacity": 497
     },
     {
       "id": "jangan",
-      "free": 129,
+      "free": 128,
       "capacity": 163
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "id": "yeonmudong",
-      "free": 116,
+      "free": 113,
       "capacity": 158
     }
   ],
